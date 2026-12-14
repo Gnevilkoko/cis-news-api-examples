@@ -13,4 +13,5 @@ No key? Free hourly headlines, RSS and JSON: https://gnevilkoko.github.io/cis-ne
 
 Related: [Telegram bot](https://github.com/Gnevilkoko/telegram-news-autopost-bot) ·
 [Discord/Slack bot](https://github.com/Gnevilkoko/discord-slack-news-bot) ·
-[awesome list](https://github.com/Gnevilkoko/awesome-cis-news-sources)
+[awesome list](https://github.com/Gnevilkoko/awesome-cis-news-sources) ·
+[Python client & CLI](https://github.com/Gnevilkoko/gazetka-python)
